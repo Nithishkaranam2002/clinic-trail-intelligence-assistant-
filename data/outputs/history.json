@@ -1,0 +1,218 @@
+[
+  {
+    "timestamp": "2026-03-16T10:51:00.228371",
+    "feature": "adverse_event_classifier",
+    "input": "Patient: 58-year-old male with Stage III NSCLC on pembrolizumab. Persistent nausea, 3-4 vomiting episodes daily. Mild fatigue. Peripheral neuropathy \u2014 tingling in hands. BP: 145/92. WBC 2.8, HGB 10.2,",
+    "output": "ADVERSE EVENT 1:\n- Event Name: Nausea\n- CTCAE Category: Gastrointestinal\n- Grade: 2\n- Grade Description: Moderate nausea; intervention may be needed; not interfering with daily activities.\n- Causality: Likely Related\n- Action Required: Monitor\n- Urgency: Routine\n\nADVERSE EVENT 2:\n- Event Name: Vomiting\n- CTCAE Category: Gastrointestinal\n- Grade: 2\n- Grade Description: Moderate vomiting; intervention may be needed; not interfering with daily activities.\n- Causality: Likely Related\n- Action Requir"
+  },
+  {
+    "timestamp": "2026-03-16T10:51:54.157404",
+    "feature": "trial_summary",
+    "input": "Phase II clinical trial studying the efficacy of pembrolizumab in patients with advanced non-small cell lung cancer (NSCLC). Inclusion Criteria: - Age 18 or older - Confirmed NSCLC diagnosis (stage II",
+    "output": "This Phase II clinical trial is investigating the effectiveness of pembrolizumab in patients with advanced non-small cell lung cancer (NSCLC). Eligible participants must be 18 years or older, have a confirmed diagnosis of stage III or IV NSCLC, and have an ECOG performance status of 0-2 with adequate organ function. Individuals are excluded if they have previously received immunotherapy, have active autoimmune diseases, severe liver dysfunction, or are pregnant or breastfeeding."
+  },
+  {
+    "timestamp": "2026-03-16T10:52:02.693615",
+    "feature": "clinical_note_summary",
+    "input": "52-year-old female with confirmed breast cancer (Stage II) presents with fatigue and mild chest discomfort. Currently taking tamoxifen 20mg daily. History of hypertension managed with lisinopril. No s",
+    "output": "Patient Details:  \n52-year-old female  \n\nDiagnosis:  \nBreast cancer (Stage II)  \n\nSymptoms:  \nFatigue, mild chest discomfort  \n\nMedications:  \nTamoxifen 20mg daily, Lisinopril for hypertension  \n\nRelevant History:  \nHistory of hypertension, no severe liver disease reported  \n\nRisk Notes:  \nECOG performance status 1, last lab results: WBC 4.2, HGB 11.8, platelets 180"
+  },
+  {
+    "timestamp": "2026-03-16T10:53:46.684739",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: * Patients must have histologically or cytologically confirmed incurable non-sma | 65-year-old male. Confirmed advanced NSCLC Stage IV. EGFR mutation positive. No prior immunothera",
+    "output": "Decision: Likely Eligible  \nReason: The patient has confirmed advanced non-small cell lung cancer with an EGFR mutation and an ECOG performance status of 1, which meets the trial's inclusion criteria. There is no indication of prior treatment with a tyrosine kinase inhibitor targeting the activated gene.  \nMatched Points:  \n- Histologically confirmed incurable non-small cell lung cancer  \n- EGFR mutation positive  \n- ECOG performance status of 1  \n- Adequate organ function  \nRisk Notes: Ensure n"
+  },
+  {
+    "timestamp": "2026-03-16T10:53:49.095278",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: * Patients with newly diagnosed, previously untreated B-lineage ALL, or having a | 65-year-old male. Confirmed advanced NSCLC Stage IV. EGFR mutation positive. No prior immunothera",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has advanced NSCLC Stage IV, which does not meet the inclusion criteria for B-lineage ALL. Additionally, the presence of a different malignancy disqualifies him from participation.  \nMatched Points:  \n- Age: 65 years  \n- ECOG status: 1  \n- Adequate organ function  \n\nRisk Notes: Patient has a different malignancy (NSCLC) and does not have B-lineage ALL."
+  },
+  {
+    "timestamp": "2026-03-16T10:53:51.941180",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: * Patients with histologically verified operable rectal cancer Dukes B and C (St | 65-year-old male. Confirmed advanced NSCLC Stage IV. EGFR mutation positive. No prior immunothera",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has advanced NSCLC Stage IV, which is not within the inclusion criteria for rectal cancer. Additionally, the patient's ECOG status does not meet the required Karnofsky Performance Status.  \nMatched Points:  \n- Age: 65 years  \n- Adequate organ function  \nRisk Notes: Patient has advanced cancer and does not meet the trial's cancer type requirement."
+  },
+  {
+    "timestamp": "2026-03-16T10:53:54.216675",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: \\- Patients aged over the age of 18 years with advanced melanoma due to receive  | 65-year-old male. Confirmed advanced NSCLC Stage IV. EGFR mutation positive. No prior immunothera",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has advanced NSCLC, not melanoma, which does not meet the trial's inclusion criteria. Additionally, the patient has not been indicated to receive immunotherapy as specified in the trial.  \nMatched Points: - Age over 18 - No prior immunotherapy  \nRisk Notes: Patient's condition does not align with trial focus on melanoma."
+  },
+  {
+    "timestamp": "2026-03-16T10:53:56.456762",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: 1. Patients must have histologically or cytologically confirmed 8th ed. AJCC Sta | 65-year-old male. Confirmed advanced NSCLC Stage IV. EGFR mutation positive. No prior immunothera",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has advanced NSCLC Stage IV, which does not meet the melanoma-specific inclusion criteria of the trial. Additionally, the trial requires histologically confirmed melanoma, which the patient does not have.  \nMatched Points:  \n- Age: 65 years old  \n- ECOG status: 1  \nRisk Notes: Patient has advanced lung cancer, which is not relevant to the melanoma trial."
+  },
+  {
+    "timestamp": "2026-03-16T10:53:59.049188",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: 1. Pathological diagnosis of pancreatic cancer requiring combination immunothera | 65-year-old male. Confirmed advanced NSCLC Stage IV. EGFR mutation positive. No prior immunothera",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has advanced NSCLC (non-small cell lung cancer) rather than pancreatic cancer, which is a specific requirement of the trial. Additionally, the trial focuses on patients requiring combination immunotherapy for pancreatic cancer.  \nMatched Points:  \n- Age: 65 years old  \n- Good general condition (ECOG status 1)  \nRisk Notes: Patient has advanced cancer, which may affect eligibility for trials focused on pancreatic cancer."
+  },
+  {
+    "timestamp": "2026-03-16T10:54:01.531406",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: 1. Age 18-70; Female; 2. Pathologically (including histologically) confirmed epi | 65-year-old male. Confirmed advanced NSCLC Stage IV. EGFR mutation positive. No prior immunothera",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient does not meet the gender requirement as the trial is for females only. Additionally, the patient has non-small cell lung cancer (NSCLC) rather than ovarian cancer.  \nMatched Points:  \n- Age: 65 (eligible)  \n- ECOG PS: 1 (eligible)  \n- Adequate organ function (eligible)  \nRisk Notes: Patient has advanced NSCLC, which is outside the trial's focus on ovarian cancer."
+  },
+  {
+    "timestamp": "2026-03-16T10:54:05.556159",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: 1. Signed Written Informed Consent: * Subjects must have signed and dated an IRB | 65-year-old male. Confirmed advanced NSCLC Stage IV. EGFR mutation positive. No prior immunothera",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient is 65 years old, which does not meet the age inclusion criteria of 70 to 89 years. Additionally, the patient has an EGFR mutation, which may indicate prior systemic therapy that is not allowed in the trial.  \nMatched Points:  \n- Confirmed advanced NSCLC Stage IV  \n- ECOG status 1  \nRisk Notes: Age and EGFR mutation status are significant barriers to eligibility."
+  },
+  {
+    "timestamp": "2026-03-16T10:54:09.267598",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: 1. Male or female \u2265 18 years of age at first visit. 2. Patients must have histol | 65-year-old male. Confirmed advanced NSCLC Stage IV. EGFR mutation positive. No prior immunothera",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has advanced NSCLC, not gastric cancer, which does not meet the inclusion criteria. Additionally, there is no mention of prior chemotherapy or immunotherapy treatment.  \nMatched Points:  \n- Male, \u2265 18 years of age  \n- Adequate organ function  \nRisk Notes: Patient has advanced cancer but does not fit the trial's specific cancer type."
+  },
+  {
+    "timestamp": "2026-03-16T10:54:11.467547",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: * Age \u2265 18 years. * Histologically verified non-metastatic rectal cancer stage 1 | 65-year-old male. Confirmed advanced NSCLC Stage IV. EGFR mutation positive. No prior immunothera",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has advanced NSCLC Stage IV, which does not meet the inclusion criteria for non-metastatic rectal cancer. Additionally, the trial requires histologically verified dMMR or MSI, which is not mentioned in the clinical note.  \nMatched Points:  \n- Age \u2265 18 years  \n- ECOG status 1  \n- Adequate organ function  \nRisk Notes: Patient has advanced cancer, which disqualifies them from the trial."
+  },
+  {
+    "timestamp": "2026-03-16T10:56:14.800086",
+    "feature": "adverse_event_classifier",
+    "input": "Open Access Case Report A Case of Suspected Metastatic Lung Cancer With Delayed Neurologic Presentation Abiola Kehinde 1, Rithvik Rai 2, Pankaj Pankaj 2 Review began 11/05/2024 Review ended 11/16/2024",
+    "output": "ADVERSE EVENT 1:\n- Event Name: Seizures\n- CTCAE Category: Neurological\n- Grade: 3\n- Grade Description: Severe; medically significant but not immediately life-threatening; hospitalization may be required.\n- Causality: Likely Related\n- Action Required: Monitor\n- Urgency: Urgent\n\nADVERSE EVENT 2:\n- Event Name: Dysphagia\n- CTCAE Category: Gastrointestinal\n- Grade: 2\n- Grade Description: Moderate; limiting age-appropriate instrumental activities of daily living.\n- Causality: Possibly Related\n- Action"
+  },
+  {
+    "timestamp": "2026-03-18T13:15:46.697866",
+    "feature": "trial_summary",
+    "input": "THIEME Case Report 491 Fine-needle Aspiration Cytology to Identify a Rare Mimicker of Breast Cancer: Plasma Cell Mastitis fi fi Citologia de aspira\u00e7\u00e3o com agulha na para identi car um simulador raro d",
+    "output": "This clinical trial discusses the use of fine-needle aspiration cytology (FNAC) to diagnose a rare condition, plasma cell mastitis, which can mimic breast cancer in clinical exams and mammograms. An 85-year-old woman with a left breast lump, initially suspected to have breast cancer, was diagnosed with plasma cell mastitis after FNAC. The tumor was surgically removed, and the final histological diagnosis confirmed the initial FNAC findings. The patient had a smooth recovery, highlighting FNAC's "
+  },
+  {
+    "timestamp": "2026-03-18T13:22:09.401836",
+    "feature": "clinical_note_summary",
+    "input": "Transcribed Medical Transcription Sample Reports and Examples Medical Specialty Allergy / Immunology - Medical Reports 5043 Medical Transcription Samples in 40 Specialties Educational Disclaimer: This",
+    "output": "Patient Details:  \n23-year-old white female  \n\nDiagnosis:  \nAllergic rhinitis  \n\nSymptoms:  \nComplaints of allergies, worsened since moving from Seattle, nasal congestion, clear drainage, mildly erythematous throat  \n\nMedications:  \nCurrent: Ortho Tri-Cyclen, Allegra  \nPast: Claritin, Zyrtec  \n\nRelevant History:  \nHistory of asthma, does not require daily medication, no known medicine allergies  \n\nRisk Notes:  \nNot mentioned"
+  },
+  {
+    "timestamp": "2026-03-18T13:31:54.798896",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: 1. Age 18-70. 2. Patients with B-cell lymphoma who are candidates to autologous  | Transcribed Medical Transcription Sample Reports and Examples Medical Specialty Allergy / Immunol",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient is a 23-year-old female with allergic rhinitis and does not have a diagnosis of B-cell lymphoma, which is a key inclusion criterion for the trial. Additionally, there is no mention of any relevant organ function or stem cell transplantation candidacy.  \nMatched Points:  \n- Age: 23 (within the 18-70 range)  \n- No B-cell lymphoma diagnosis  \nRisk Notes: Patient's current condition is unrelated to the trial's focus on B-cell lymphoma and stem cell"
+  },
+  {
+    "timestamp": "2026-03-18T13:33:56.460491",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: 1. Age 18-70. 2. Patients with B-cell lymphoma who are candidates to autologous  | Patient: 67-year-old male Chief Complaint: Follow-up for Stage IIIA non-small cell lung cancer (N",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has non-small cell lung cancer (NSCLC) and does not meet the inclusion criteria for B-cell lymphoma. Additionally, the patient's performance status is ECOG 1, which is acceptable, but the primary diagnosis does not align with the trial requirements.  \nMatched Points:  \n- Age: 67 (eligible)  \n- Performance Status: ECOG 1 (eligible)  \nRisk Notes: The patient is currently undergoing treatment for a different cancer type, which disqualifies them fr"
+  },
+  {
+    "timestamp": "2026-03-18T13:36:26.565818",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: * Patients must have histologically or cytologically confirmed incurable non-sma | Patient: 67-year-old male Chief Complaint: Follow-up for Stage IIIA non-small cell lung cancer (N",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient is currently receiving pembrolizumab, which is an immunotherapy, not a tyrosine kinase inhibitor targeting the activated gene as required by the trial. Additionally, the patient has Stage IIIA non-small cell lung cancer, which does not meet the inclusion criteria for incurable disease.  \nMatched Points:  \n- ECOG performance status of 1  \n- No significant weight loss  \nRisk Notes: Patient is on immunotherapy, which is not allowed in the trial."
+  },
+  {
+    "timestamp": "2026-03-18T13:36:36.103121",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: * Patients with newly diagnosed, previously untreated B-lineage ALL, or having a | Patient: 67-year-old male Chief Complaint: Follow-up for Stage IIIA non-small cell lung cancer (N",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has a history of Stage IIIA non-small cell lung cancer, which is an active malignancy, disqualifying him from participation in the trial. Additionally, he is currently undergoing treatment with pembrolizumab, which is not aligned with the trial's inclusion criteria.  \nMatched Points:  \n- Age: 67 years  \n- Performance Status: ECOG 1  \n- Creatinine: 1.1 mg/dL (normal)  \nRisk Notes: Active malignancy and ongoing treatment with pembrolizumab."
+  },
+  {
+    "timestamp": "2026-03-18T13:46:26.428214",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: * Patients must have histologically or cytologically confirmed incurable non-sma | 68-year-old female Diagnosis: Metastatic breast cancer, HER2 positive, Stage IV No prior targeted",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has metastatic breast cancer, which does not meet the inclusion criteria for non-small cell lung cancer. Additionally, the patient is HER2 positive, which is not one of the specified activating mutations required for the trial.  \nMatched Points:  \n- ECOG performance status 0  \n- Adequate organ function  \n\nRisk Notes: Patient's cancer type does not align with trial requirements."
+  },
+  {
+    "timestamp": "2026-03-18T13:46:28.446769",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: * Patients with newly diagnosed, previously untreated B-lineage ALL, or having a | 68-year-old female Diagnosis: Metastatic breast cancer, HER2 positive, Stage IV No prior targeted",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has a diagnosis of metastatic breast cancer, which is a co-existing malignancy, making her ineligible for the trial. Additionally, she does not meet the inclusion criteria for B-lineage ALL.  \nMatched Points:  \n- ECOG performance status 0  \n- Adequate organ function (Creatinine 0.9)  \nRisk Notes: Presence of metastatic breast cancer disqualifies her from participation."
+  },
+  {
+    "timestamp": "2026-03-18T13:46:30.915910",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: * Patients with histologically verified operable rectal cancer Dukes B and C (St | 68-year-old female Diagnosis: Metastatic breast cancer, HER2 positive, Stage IV No prior targeted",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has metastatic breast cancer, which is an exclusion criterion for the trial. Additionally, the trial requires operable rectal cancer, which the patient does not have.  \nMatched Points:  \n- Age: 68 years  \n- ECOG performance status: 0  \n- Adequate organ function: WBC, HGB, Platelets, Creatinine within normal range  \nRisk Notes: Patient has Stage IV cancer, which is not aligned with trial criteria."
+  },
+  {
+    "timestamp": "2026-03-18T13:46:33.592931",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: \\- Patients aged over the age of 18 years with advanced melanoma due to receive  | 68-year-old female Diagnosis: Metastatic breast cancer, HER2 positive, Stage IV No prior targeted",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has metastatic breast cancer, which does not meet the inclusion criteria for advanced melanoma. Additionally, the patient is not receiving first-line systemic treatment with immunotherapy.  \nMatched Points: - Age over 18 - Treatment naive - ECOG performance status 0  \nRisk Notes: Patient's cancer type is not aligned with trial criteria."
+  },
+  {
+    "timestamp": "2026-03-18T13:46:36.510221",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: 1. Patients must have histologically or cytologically confirmed 8th ed. AJCC Sta | 68-year-old female Diagnosis: Metastatic breast cancer, HER2 positive, Stage IV No prior targeted",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has metastatic breast cancer, not melanoma, and does not meet the specific cancer type criteria outlined in the trial. Additionally, the trial requires patients to have oligometastatic melanoma, which is not applicable in this case.  \nMatched Points:  \n- Age: 68 years old  \n- ECOG performance status: 0  \nRisk Notes: Patient has Stage IV cancer but is not eligible due to cancer type."
+  },
+  {
+    "timestamp": "2026-03-18T13:46:38.262697",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: 1. Pathological diagnosis of pancreatic cancer requiring combination immunothera | 68-year-old female Diagnosis: Metastatic breast cancer, HER2 positive, Stage IV No prior targeted",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has a diagnosis of metastatic breast cancer, which does not meet the inclusion criteria of having pancreatic cancer. Additionally, the trial requires a pathological diagnosis of pancreatic cancer specifically.  \nMatched Points:  \n- Aged 68 years old  \n- ECOG performance status 0  \n- Adequate organ function  \n\nRisk Notes: Patient's cancer type does not align with trial requirements."
+  },
+  {
+    "timestamp": "2026-03-18T13:46:40.880156",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: 1. Age 18-70; Female; 2. Pathologically (including histologically) confirmed epi | 68-year-old female Diagnosis: Metastatic breast cancer, HER2 positive, Stage IV No prior targeted",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has metastatic breast cancer, which does not meet the inclusion criteria for ovarian cancer. Additionally, the patient is treatment naive and does not have a confirmed HRR gene mutation.  \nMatched Points:  \n- Age: 68 years old  \n- Female  \n- ECOG PS: 0  \n- Adequate organ function: all labs within normal range  \nRisk Notes: Patient's cancer type is not aligned with trial requirements."
+  },
+  {
+    "timestamp": "2026-03-18T13:46:43.115507",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: 1. Signed Written Informed Consent: * Subjects must have signed and dated an IRB | 68-year-old female Diagnosis: Metastatic breast cancer, HER2 positive, Stage IV No prior targeted",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient is 68 years old, which does not meet the age requirement of 70 to 89 years. Additionally, the patient has a diagnosis of metastatic breast cancer, which is not NSCLC.  \nMatched Points:  \n- ECOG performance status 0  \n- No prior targeted therapy or immunotherapy  \nRisk Notes: Patient has metastatic breast cancer, which is outside the trial's focus on NSCLC."
+  },
+  {
+    "timestamp": "2026-03-18T13:46:45.511243",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: 1. Male or female \u2265 18 years of age at first visit. 2. Patients must have histol | 68-year-old female Diagnosis: Metastatic breast cancer, HER2 positive, Stage IV No prior targeted",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has metastatic breast cancer, not gastric cancer, which does not meet the trial's inclusion criteria. Additionally, the patient is treatment naive and has not received second-line or third-line chemotherapy.  \nMatched Points:  \n- Age: 68 years old  \n- ECOG performance status: 0  \n- No active infections  \nRisk Notes: Patient's cancer type and treatment history do not align with trial requirements."
+  },
+  {
+    "timestamp": "2026-03-18T13:46:47.942551",
+    "feature": "recruitment_match",
+    "input": "Inclusion Criteria: * Age \u2265 18 years. * Histologically verified non-metastatic rectal cancer stage 1 | 68-year-old female Diagnosis: Metastatic breast cancer, HER2 positive, Stage IV No prior targeted",
+    "output": "Decision: Likely Not Eligible  \nReason: The patient has metastatic breast cancer, which does not meet the inclusion criteria of having non-metastatic rectal cancer. Additionally, the trial requires histologically verified dMMR or MSI, which is not mentioned in the clinical note.  \nMatched Points:  \n- Age \u2265 18 years  \n- ECOG performance status 0  \n- Adequate organ function  \n\nRisk Notes: The patient's metastatic status disqualifies her from the trial."
+  },
+  {
+    "timestamp": "2026-03-18T13:53:57.704152",
+    "feature": "adverse_event_classifier",
+    "input": "BVD-523 BioMed Valley Discoveries, Inc. Clinical Study Protocol: BVD-523-01 CLINICAL STUDY PROTOCOL PHASE 1 DOSE-ESCALATION, SAFETY, PHARMACOKINETIC AND PHARMACODYNAMIC STUDY OF BVD-523 IN PATIENTS WI",
+    "output": "No adverse events identified in this clinical note."
+  },
+  {
+    "timestamp": "2026-03-18T13:54:09.583929",
+    "feature": "adverse_event_classifier",
+    "input": "BVD-523 BioMed Valley Discoveries, Inc. Clinical Study Protocol: BVD-523-01 CLINICAL STUDY PROTOCOL PHASE 1 DOSE-ESCALATION, SAFETY, PHARMACOKINETIC AND PHARMACODYNAMIC STUDY OF BVD-523 IN PATIENTS WI",
+    "output": "No adverse events identified in this clinical note."
+  },
+  {
+    "timestamp": "2026-03-18T13:54:21.975555",
+    "feature": "adverse_event_classifier",
+    "input": "BVD-523 BioMed Valley Discoveries, Inc. Clinical Study Protocol: BVD-523-01 CLINICAL STUDY PROTOCOL PHASE 1 DOSE-ESCALATION, SAFETY, PHARMACOKINETIC AND PHARMACODYNAMIC STUDY OF BVD-523 IN PATIENTS WI",
+    "output": "No adverse events identified in this clinical note."
+  },
+  {
+    "timestamp": "2026-03-18T13:54:32.416998",
+    "feature": "adverse_event_classifier",
+    "input": "BVD-523 BioMed Valley Discoveries, Inc. Clinical Study Protocol: BVD-523-01 CLINICAL STUDY PROTOCOL PHASE 1 DOSE-ESCALATION, SAFETY, PHARMACOKINETIC AND PHARMACODYNAMIC STUDY OF BVD-523 IN PATIENTS WI",
+    "output": "No adverse events identified in this clinical note."
+  },
+  {
+    "timestamp": "2026-03-18T13:57:52.711930",
+    "feature": "adverse_event_classifier",
+    "input": "Transcribed Medical Transcription Sample Reports and Examples Medical Specialty Hematology - Oncology - Medical Reports 5043 Medical Transcription Samples in 40 Specialties Educational Disclaimer: Thi",
+    "output": "No adverse events identified in this clinical note."
+  },
+  {
+    "timestamp": "2026-03-18T14:00:50.199751",
+    "feature": "adverse_event_classifier",
+    "input": "Patient: 54-year-old female with Stage III breast cancer. Currently on AC chemotherapy Cycle 3 Day 8. Doxorubicin 60mg/m2 and Cyclophosphamide 600mg/m2. Presenting complaints: Severe nausea and vomiti",
+    "output": "ADVERSE EVENT 1:\n- Event Name: Nausea\n- CTCAE Category: Gastrointestinal\n- Grade: 3\n- Grade Description: Severe nausea; intractable; requires intervention.\n- Causality: Likely Related\n- Action Required: Hospitalization Required\n- Urgency: Critical\n\nADVERSE EVENT 2:\n- Event Name: Vomiting\n- CTCAE Category: Gastrointestinal\n- Grade: 3\n- Grade Description: Severe vomiting; intractable; requires intervention.\n- Causality: Likely Related\n- Action Required: Hospitalization Required\n- Urgency: Critical"
+  }
+]

@@ -1,0 +1,17 @@
+[project]
+name = "clinical-trial-intelligence-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Nithish Karanam", email = "nithishkaranam@example.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+clinical-trial-intelligence-assistant = "clinical_trial_intelligence_assistant:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

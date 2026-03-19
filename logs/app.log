@@ -1,0 +1,101 @@
+2026-03-14 23:08:36,643 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-14 23:10:32,253 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-14 23:10:32,258 | INFO | Recruitment match generated for trial length: 1846, note length: 150
+2026-03-16 02:08:26,094 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:08:26,098 | INFO | AE classification complete — events: 7, max grade: 4, urgent: True
+2026-03-16 02:13:32,571 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:13:32,573 | INFO | AE classification complete — events: 8, max grade: 2, urgent: False
+2026-03-16 02:15:49,640 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:15:50,183 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:15:50,592 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:15:53,356 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:15:54,463 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:15:55,423 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:15:55,833 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:15:56,529 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:15:57,041 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:15:58,168 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:16:15,679 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:16:15,680 | INFO | Generated summary for text length: 315
+2026-03-16 02:37:40,600 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:37:40,604 | INFO | AE classification complete — events: 0, max grade: 0, urgent: False
+2026-03-16 02:40:44,382 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:40:44,383 | INFO | Generated summary for text length: 160787
+2026-03-16 02:45:05,216 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 02:45:05,218 | INFO | AE classification complete — events: 4, max grade: 3, urgent: False
+2026-03-16 10:51:00,224 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 10:51:00,228 | INFO | AE classification complete — events: 7, max grade: 2, urgent: False
+2026-03-16 10:51:53,073 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 10:51:54,157 | INFO | Stored trial in ChromaDB: 6f3601dc-b370-42ad-826b-d21230de1ee9
+2026-03-16 10:51:54,157 | INFO | Trial summary generated for text length: 399
+2026-03-16 10:52:02,594 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 10:52:02,693 | INFO | Stored clinical note in ChromaDB: cbe882d9-b495-49ea-8778-4a03aeab249c
+2026-03-16 10:52:02,693 | INFO | Clinical note summary generated for text length: 312
+2026-03-16 10:53:46,680 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 10:53:46,684 | INFO | Recruitment match generated — trial: 999 chars, note: 163 chars
+2026-03-16 10:53:49,092 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 10:53:49,095 | INFO | Recruitment match generated — trial: 997 chars, note: 163 chars
+2026-03-16 10:53:51,940 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 10:53:51,941 | INFO | Recruitment match generated — trial: 897 chars, note: 163 chars
+2026-03-16 10:53:54,214 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 10:53:54,216 | INFO | Recruitment match generated — trial: 638 chars, note: 163 chars
+2026-03-16 10:53:56,456 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 10:53:56,456 | INFO | Recruitment match generated — trial: 999 chars, note: 163 chars
+2026-03-16 10:53:59,046 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 10:53:59,049 | INFO | Recruitment match generated — trial: 831 chars, note: 163 chars
+2026-03-16 10:54:01,530 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 10:54:01,531 | INFO | Recruitment match generated — trial: 999 chars, note: 163 chars
+2026-03-16 10:54:05,555 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 10:54:05,557 | INFO | Recruitment match generated — trial: 992 chars, note: 163 chars
+2026-03-16 10:54:09,260 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 10:54:09,267 | INFO | Recruitment match generated — trial: 997 chars, note: 163 chars
+2026-03-16 10:54:11,463 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 10:54:11,467 | INFO | Recruitment match generated — trial: 999 chars, note: 163 chars
+2026-03-16 10:56:14,798 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-16 10:56:14,800 | INFO | AE classification complete — events: 4, max grade: 3, urgent: False
+2026-03-18 13:15:46,551 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:15:46,697 | INFO | Stored trial in ChromaDB: d2682e5a-cb49-4ee2-8099-1b5a5971087a
+2026-03-18 13:15:46,698 | INFO | Trial summary generated for text length: 4014
+2026-03-18 13:22:09,285 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:22:09,401 | INFO | Stored clinical note in ChromaDB: 40446c4b-07cc-4e09-8f74-b0475575296b
+2026-03-18 13:22:09,402 | INFO | Clinical note summary generated for text length: 3720
+2026-03-18 13:31:54,795 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:31:54,799 | INFO | Recruitment match generated — trial: 2014 chars, note: 2014 chars
+2026-03-18 13:33:56,455 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:33:56,461 | INFO | Recruitment match generated — trial: 2014 chars, note: 977 chars
+2026-03-18 13:36:26,564 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:36:26,566 | INFO | Recruitment match generated — trial: 1843 chars, note: 977 chars
+2026-03-18 13:36:36,102 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:36:36,103 | INFO | Recruitment match generated — trial: 1559 chars, note: 977 chars
+2026-03-18 13:46:26,426 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:46:26,430 | INFO | Recruitment match generated — trial: 999 chars, note: 425 chars
+2026-03-18 13:46:28,446 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:46:28,447 | INFO | Recruitment match generated — trial: 997 chars, note: 425 chars
+2026-03-18 13:46:30,915 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:46:30,916 | INFO | Recruitment match generated — trial: 897 chars, note: 425 chars
+2026-03-18 13:46:33,592 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:46:33,593 | INFO | Recruitment match generated — trial: 638 chars, note: 425 chars
+2026-03-18 13:46:36,509 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:46:36,510 | INFO | Recruitment match generated — trial: 999 chars, note: 425 chars
+2026-03-18 13:46:38,262 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:46:38,262 | INFO | Recruitment match generated — trial: 831 chars, note: 425 chars
+2026-03-18 13:46:40,879 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:46:40,880 | INFO | Recruitment match generated — trial: 999 chars, note: 425 chars
+2026-03-18 13:46:43,114 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:46:43,115 | INFO | Recruitment match generated — trial: 992 chars, note: 425 chars
+2026-03-18 13:46:45,509 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:46:45,511 | INFO | Recruitment match generated — trial: 997 chars, note: 425 chars
+2026-03-18 13:46:47,941 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:46:47,943 | INFO | Recruitment match generated — trial: 999 chars, note: 425 chars
+2026-03-18 13:53:57,701 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:53:57,704 | INFO | AE classification complete — events: 0, max grade: 0, urgent: False
+2026-03-18 13:54:09,580 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:54:09,585 | INFO | AE classification complete — events: 0, max grade: 0, urgent: False
+2026-03-18 13:54:21,971 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:54:21,977 | INFO | AE classification complete — events: 0, max grade: 0, urgent: False
+2026-03-18 13:54:32,415 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:54:32,417 | INFO | AE classification complete — events: 0, max grade: 0, urgent: False
+2026-03-18 13:57:52,709 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 13:57:52,712 | INFO | AE classification complete — events: 0, max grade: 0, urgent: False
+2026-03-18 14:00:50,192 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-18 14:00:50,202 | INFO | AE classification complete — events: 13, max grade: 4, urgent: True
